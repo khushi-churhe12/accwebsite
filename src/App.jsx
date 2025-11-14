@@ -11,6 +11,7 @@ function App() {
   return (
     <div className="App">
       <Header />
+      {/* routers for my project */}
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
