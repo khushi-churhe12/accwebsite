@@ -1,0 +1,9 @@
+.about{
+    display: flex;
+    padding: 3%;
+    background-color: antiquewhite;
+}
+
+.para{
+    margin: 2%;
+}

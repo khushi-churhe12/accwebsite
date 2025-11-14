@@ -1,0 +1,29 @@
+.heroimg{
+    width: 100%;
+    height: 91vh;
+}
+
+.cardssec{
+    padding-left: 9%;
+    padding-right: 9%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+
+.cc{
+    margin-left: 5%;
+}
+
+.cimg{
+    width: 500px;
+    height: 250px;
+}
+
+.info{
+    padding-left: 9%;
+    padding-right: 9%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    background-color:rgb(160, 160, 232);
+    border: 2px solid black;
+}
