@@ -6,7 +6,6 @@ import Gallery from "./Components/Gallery/Gallery";
 import Header from "./Components/Header/Header";
 import Home from "./Components/Home/Home";
 import Vgallery from "./Components/Vgallery/Vgallery";
-
 function App() {
   return (
     <div className="App">
@@ -18,6 +17,7 @@ function App() {
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/Vgallery" element={<Vgallery />} />
         <Route path="/contact" element={<Contact />} />
+        
       </Routes>
       <Footer />
     </div>

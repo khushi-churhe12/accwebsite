@@ -1,8 +1,11 @@
 import React from 'react'
+import CommanHead from '../CommanHeading/CommanHead'
 
 const Contact = () => {
     return (
         <div>
+       <CommanHead name='Contact us' />
+
             <div className='flex '>
                 <div>
                     {/* <img src="https://wallpapers.com/images/hd/wooden-blocks-contact-us-vh58juahu6kzh7i8.jpghttps://media.giphy.com/media/KAGNjQwiadTJw0eLs2/giphy.gifhttps://wallpapercave.com/wp/wp11657045.pnghttps://wallpapercave.com/wp/wp12461001.pnghttp://getwallpapers.com/wallpaper/full/e/3/d/15259.jpg" alt="image1"
@@ -10,8 +13,9 @@ const Contact = () => {
                        <img src="https://static.vecteezy.com/system/resources/previews/000/453/432/original/vector-contact-us-background.jpg" alt="img1"
                        width="600" height="200" />
                 </div>
+
                 {/* contact form start */}
-                <div className='ml-5 bg-gray-300 p-5'>
+                <div className='ml-5 bg-gray-300 p-6'>
                      <center><h1>Contact Us</h1></center>
 
                      <form className="max-w-md mx-auto p-7 " >

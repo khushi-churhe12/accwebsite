@@ -1,3 +1,4 @@
+import CommanHead from '../CommanHeading/CommanHead';
 import './Home.css'
 const Home = () => {
    return (
@@ -5,18 +6,18 @@ const Home = () => {
          {/* hero section start */}
          <div>
 
-            <img className="heroimg" src="https://plus.unsplash.com/premium_photo-1720287601920-ee8c503af775?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="image 1" />
+            <img className="heroimg" src="https://images.yourstory.com/cs/2/96eabe90392211eb93f18319e8c07a74/tedx-1683825480684.jpeg" alt="image 1" />
 
          </div>
          {/* hero section end */}
-
+       <CommanHead name='Ted Talks'/>
 
          {/* card section start */}
          <div className=" cardssec flex">
             {/* card 1 start */}
             <div className="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700">
                <a href="#">
-                  <img className=" cimg rounded-t-lg" src="https://logospng.org/wp-content/uploads/java.png" alt='java img' />
+                  <img className=" cimg rounded-t-lg" src="https://content.wisestep.com/wp-content/uploads/2016/02/inspirational-ted-talks-leadership.jpg" alt='java img' />
                </a>
                <div className="p-5">
                   <a href="#">
